@@ -52,7 +52,7 @@ A Python utility for secure password hashing and verification, combining a globa
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/infiniteHasher.git
+git clone https://github.com/porgrammerSoma880/inifiniteHasher.git
 cd infiniteHasher
 
 
